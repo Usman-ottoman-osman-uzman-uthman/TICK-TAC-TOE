@@ -1,0 +1,116 @@
+# depslib dependency file v1.0
+1759460603 source:d:\heart and brain\heartandbrain\main.cpp
+	<GL/glew.h>
+	<GLFW/glfw3.h>
+	<iostream>
+	<cmath>
+	<vector>
+	<string>
+	<thread>
+	<chrono>
+	"stb_easy_font.h"
+	<GL/glew.h>
+	<GLFW/glfw3.h>
+	<cmath>
+	<iostream>
+	<GLFW/glfw3.h>
+	<cmath>
+	<iostream>
+	<GLFW/glfw3.h>
+	<cmath>
+	<iostream>
+
+1759412180 d:\heart and brain\heartandbrain\stb_easy_font.h
+	<stdlib.h>
+	<math.h>
+
+1764720754 source:d:\solar system\main.cpp
+	<GL/glew.h>
+	<GL/glut.h>
+	<algorithm>
+	<cmath>
+	<cstdlib>
+	<ctime>
+	<iomanip>
+	<iostream>
+	<map>
+	<sstream>
+	<string>
+	<vector>
+	<windows.h>
+	"stb_image.h"
+
+1764718615 d:\solar system\stb_image.h
+	"stb_image.h"
+	<stdio.h>
+	<stdlib.h>
+	<stdarg.h>
+	<stddef.h>
+	<stdlib.h>
+	<string.h>
+	<limits.h>
+	<math.h>
+	<stdio.h>
+	<assert.h>
+	<stdint.h>
+	<emmintrin.h>
+	<intrin.h>
+	<arm_neon.h>
+
+1766310990 source:d:\mateen\main.cpp
+	<GLFW/glfw3.h>
+	<algorithm>
+	<cmath>
+	<cstdlib>
+	<ctime>
+	<iostream>
+	<string>
+	<vector>
+	<windows.h>
+	"stb_easy_font.h"
+
+1752740856 source:d:\mateen\src\glad.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<glad/glad.h>
+	<windows.h>
+	<winapifamily.h>
+	<dlfcn.h>
+
+1752740856 d:\mateen\include\glad\glad.h
+	<KHR/khrplatform.h>
+
+1752740856 d:\mateen\include\khr\khrplatform.h
+	<stdint.h>
+	<inttypes.h>
+	<stdint.h>
+
+1708700017 d:\mateen\include\glfw\glfw3.h
+	<stddef.h>
+	<stdint.h>
+	<vulkan/vulkan.h>
+	<GLES/gl.h>
+	<GLES/glext.h>
+	<GLES2/gl2.h>
+	<GLES2/gl2ext.h>
+	<GLES3/gl3.h>
+	<GLES2/gl2ext.h>
+	<GLES3/gl31.h>
+	<GLES2/gl2ext.h>
+	<GLES3/gl32.h>
+	<GLES2/gl2ext.h>
+	<OpenGL/gl3.h>
+	<OpenGL/gl3ext.h>
+	<GL/glcorearb.h>
+	<GL/glext.h>
+	<OpenGL/glu.h>
+	<GL/glu.h>
+	<OpenGL/gl.h>
+	<GL/gl.h>
+	<GL/glext.h>
+
+1759412180 d:\mateen\stb_easy_font.h
+	<stdlib.h>
+	<math.h>
+
